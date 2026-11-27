@@ -1,7 +1,7 @@
 """social_sentiment.
 
 Package racine du projet de Plateforme d'Analyse des Sentiments sur
-les Réseaux Sociaux pour les Événements Sportifs (Football).
+les RÃ©seaux Sociaux pour les Ã‰vÃ©nements Sportifs (Football).
 """
 
 

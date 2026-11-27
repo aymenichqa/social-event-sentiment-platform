@@ -1,4 +1,6 @@
-# Document de César Cour (CDC) - Version 0.1
+# Cahier des charges (CDC) — Version 0.1 (historique)
+
+> ⚠️ Ce document est conservé pour l'historique du projet. Il est remplacé par [`01_cahier_des_charges.md`](01_cahier_des_charges.md) (v1.0, 27/11/2026), qui contient le périmètre, les personas, les exigences testables et les critères d'acceptation.
 
 Plafond du projet : **Conception et développement d'une plateforme intelligente d'analyse des sentiments et de détection des tendances sur les réseaux sociaux lors d'événements sportifs de football.**
 

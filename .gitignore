@@ -33,3 +33,6 @@ models/
 # IDE
 .vscode/*
 !.vscode/settings.json
+
+# Pièces jointes de conversation (hors périmètre du projet)
+.cloud-attachments/

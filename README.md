@@ -2,6 +2,8 @@
 
 Plateforme d'analyse des sentiments et de détection de tendances sur les réseaux sociaux pour les événements sportifs de football.
 
+**Binôme :** Ihssane Moutchou et Aymen Ichqarrane — projet académique (PFA).
+
 ## Présentation
 
 Ce projet vise à concevoir et développer une plateforme de **Social Listening** spécialisée dans les événements de football.
@@ -60,11 +62,28 @@ pip install -r requirements.txt
 ## Contenu de ce dépôt
 
 - `README.md` : ce document.
-- `docs/CDC_v0.1.md` : cahier des charges de base du projet.
+- `docs/00_audit_squelette_et_architecture.md` : audit du squelette et de l'architecture de départ.
+- `docs/01_cahier_des_charges.md` : cahier des charges v1.0 (semaine 1).
+- `docs/02_etat_de_lart_et_sources.md` : état de l'art, inventaire des sources et choix argumenté du dataset (semaine 2).
+- `docs/03_architecture_et_conception.md` : architecture C4/UML, modèle de données et décisions d'architecture (semaine 3).
+- `docs/04_fiche_de_cadrage_remplie.md` : fiche de suivi de l'encadrant remplie (30 questions, jalon 1).
+- `docs/05_compte_rendu_semaine2.md` : compte rendu d'avancement de la semaine 2 (livrable L2).
+- `docs/CDC_v0.1.md` : première version du cahier des charges, conservée pour historique.
 - `requirements.txt` : dépendances Python.
 - `.gitignore` : fichiers à ignorer (données brutes, fichiers de cache, variables d'environnement).
 - `src/social_sentiment/` : code source Python du pipeline.
 - `data/`, `reports/`, `notebooks/`, `scripts/`, `frontend/` : fichiers générés ou à créer.
+
+## Documentation par jalon
+
+| Semaine | Document | Critère de validation |
+| :-- | :-- | :-- |
+| — | `docs/00_audit_squelette_et_architecture.md` | État des lieux, écarts et plan de remédiation |
+| 1 | `docs/01_cahier_des_charges.md` | Périmètre et utilisateurs définis |
+| 2 | `docs/02_etat_de_lart_et_sources.md` | Sources et contraintes documentées |
+| 3 | `docs/03_architecture_et_conception.md` | Architecture validée (C4 / UML) |
+| 1–3 | `docs/04_fiche_de_cadrage_remplie.md` | Fiche de suivi (30 questions) prête pour la revue |
+| 2 | `docs/05_compte_rendu_semaine2.md` | Compte rendu L2 : état réel et écarts déclarés |
 
 ## Licence
 

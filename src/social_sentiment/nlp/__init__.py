@@ -1,4 +1,4 @@
-"""nlp - Modèles de traitement du langage naturel.
+"""nlp - ModÃ¨les de traitement du langage naturel.
 
 """
 
