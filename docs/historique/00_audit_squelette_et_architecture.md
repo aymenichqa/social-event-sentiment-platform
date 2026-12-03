@@ -4,7 +4,7 @@
 **Étudiants :** Ihssane Moutchou, Aymen Ichqarrane — **Encadrant :** Larhlimi Abderrahim — **Établissement :** EMSI
 **Dépôt :** `social-event-sentiment-platform` — branche `main`
 **Date de l'audit :** 27/11/2026
-**Périmètre audité :** arborescence, 17 fichiers suivis par Git, 4 commits, `README.md`, `docs/CDC_v0.1.md`, `requirements.txt`, `.gitignore`, configuration éditeur.
+**Périmètre audité :** arborescence, 17 fichiers suivis par Git, 4 commits, `README.md`, `docs/historique/CDC_v0.1.md`, `requirements.txt`, `.gitignore`, configuration éditeur.
 **Hors périmètre :** aucun code métier n'existe encore, l'audit porte donc sur la structure, la cohérence documentaire et les décisions manquantes.
 
 ---
@@ -85,7 +85,7 @@ social-event-sentiment-platform/
 | # | Constat | Preuve | Impact |
 | :-- | :-- | :-- | :-- |
 | P0-1 | **Aucun code exécutable.** Les 7 packages ne contiennent qu'une docstring ; `nlp/__init__.py` déclare même `__all__ = ["sentiment_classifier", "keyword_extractor", "language_identifier"]` alors qu'aucun de ces modules n'existe. | `src/social_sentiment/nlp/__init__.py` | Un `import` de ces symboles échoue ; le « walking skeleton » demandé par la démarche n'existe pas encore. |
-| P0-2 | **Le cahier des charges v0.1 n'est pas évaluable.** Aucune exigence non fonctionnelle chiffrée, pas de hors-périmètre explicite, pas de user stories priorisées, pas de critères d'acceptation mesurables. | `docs/CDC_v0.1.md` §6–§8 | Le critère de validation S1 (« périmètre et utilisateurs définis ») n'est que partiellement rempli. |
+| P0-2 | **Le cahier des charges v0.1 n'est pas évaluable.** Aucune exigence non fonctionnelle chiffrée, pas de hors-périmètre explicite, pas de user stories priorisées, pas de critères d'acceptation mesurables. | `docs/historique/CDC_v0.1.md` §6–§8 | Le critère de validation S1 (« périmètre et utilisateurs définis ») n'est que partiellement rempli. |
 | P0-3 | **Le stockage n'est pas tranché** : « MongoDB ou PostgreSQL » dans le README, aucune décision. | `README.md`, ligne « Stockage & messagerie » du planning | Impossible de concevoir le schéma de données, les index et les requêtes d'agrégation temporelle (S3/S4). |
 | P0-4 | **Aucun dataset identifié ni licencié** dans le dépôt. | Recherche `dataset` dans le dépôt : 0 résultat | Le jalon S2 (« sources et contraintes documentées ») est vide, et la S4 ne peut pas démarrer. |
 | P0-5 | **Aucune architecture représentée** : pas de diagramme de contexte, de conteneurs, de classes, de séquence ni de schéma de données. | `docs/` ne contient que `CDC_v0.1.md` | Le critère S3 (« architecture validée ») n'est pas démontrable. |
@@ -96,7 +96,7 @@ social-event-sentiment-platform/
 | :-- | :-- | :-- | :-- |
 | P1-1 | **`requirements.txt` incohérent avec la stack annoncée et non épinglé.** Aucune version, pas de `fastapi`, `uvicorn`, `pydantic`, `sqlalchemy`/`motor`, `transformers`, `torch`, `datasets`, `httpx`, ni outil de qualité. | `requirements.txt` | Installation non reproductible ; l'API et le volet IA ne peuvent pas tourner. |
 | P1-2 | **Encodage cassé dans deux fichiers Python** (`ISO-8859` au lieu d'UTF-8) : `R�seaux`, `�v�nements`. | `file src/social_sentiment/__init__.py` → *ISO-8859 text* | Accents illisibles, risque d'erreur à l'import sous Python 3, diffs illisibles. **Corrigé dans ce commit.** |
-| P1-3 | **Titre du CDC altéré** : « Document de César Cour (CDC) » et « Plafond du projet » (au lieu de « Périmètre »). | `docs/CDC_v0.1.md`, lignes 1 et 3 | Erreur visible en soutenance ; le document n'est pas citable en l'état. **Remplacé par `01_cahier_des_charges.md`.** |
+| P1-3 | **Titre du CDC altéré** : « Document de César Cour (CDC) » et « Plafond du projet » (au lieu de « Périmètre »). | `docs/historique/CDC_v0.1.md`, lignes 1 et 3 | Erreur visible en soutenance ; le document n'est pas citable en l'état. **Remplacé par `01_cahier_des_charges.md`.** |
 | P1-4 | **Dossiers annoncés mais absents du dépôt distant** : `configs/`, `frontend/`, `notebooks/`, `reports/`, `scripts/`, `tests/` sont vides, donc non suivis par Git. | `find configs frontend notebooks reports scripts tests -type f` → 0 | Le `README.md` décrit une arborescence qui n'existe pas dans un clone neuf ; pas de point d'entrée pour les tests. |
 | P1-5 | **Projet non packagé** : pas de `pyproject.toml`, `src/` n'est pas installable, pas de `conftest.py`, pas de configuration `pytest`. | Absence de fichier | `pytest` ne trouvera pas le package sans bidouille de `sys.path` ; la reproductibilité notée dans le barème est fragilisée. |
 | P1-6 | **Environnement local en Python 3.14.4** alors que l'écosystème IA (PyTorch, certains wheels) est plus sûr en 3.11/3.12. | `python --version` → 3.14.4 | Risque de blocage à l'installation de `torch`/`transformers` en S5. |

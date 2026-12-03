@@ -336,7 +336,7 @@ Dire « non » à temps vaut mieux que promettre et échouer. Les éléments sui
 5. Le document 08 exigeait que huit décisions soient tranchées dès J1 : le critère est devenu « statut écrit : tranchée, reportée ou en attente motivée ».
 6. **Trois décisions bloquantes ont été tranchées le 03/12/2026** par le binôme, avec justification et repli : la version de Python (DEC-031, 3.14.4 conservé), Lambda (DEC-010, retenu avec le test de réconciliation), et la capture de changements (DEC-054, Debezium avec repli « boîte d'envoi »). Elles sont détaillées dans `12_VISION_DIVISION_CONFORMITE.md` §4 ; seule la confirmation de l'enseignant reste à recueillir.
 
-Les autres décisions se prennent en écrivant le code, pas en attendant une réponse. **Aucune métrique n'a été inventée, aucun fichier de code n'a été touché, et les anciens documents n'ont pas été modifiés : `git status` ne montrait que `docs/mioevents/` avant l'envoi du 03/12.**
+Les autres décisions se prennent en écrivant le code, pas en attendant une réponse. **Aucune métrique n'a été inventée, aucun fichier de code n'a été touché, et les anciens documents n'ont pas été modifiés : `git status` ne montrait que `docs/` avant l'envoi du 03/12.**
 
 ---
 

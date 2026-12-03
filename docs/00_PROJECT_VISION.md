@@ -34,7 +34,7 @@ Deux points de méthode :
 1. Le nom est adopté dans la documentation à partir de ce document.
 2. **Le dépôt Git s'appelle encore `social-event-sentiment-platform`.** Nous ne le renommons pas pendant cette mission : c'est une opération à effet de bord (URL distante, clones existants, liens déjà partagés) qui doit être décidée et planifiée, pas improvisée. Voir **DEC-001**.
 
-Conséquence pratique : pendant la transition, les documents de référence vivent dans `docs/mioevents/`, l'ancien nom reste dans le dépôt et dans l'historique Git, et aucun document antérieur n'est modifié. Cette coexistence est assumée et datée.
+Conséquence pratique : pendant la transition, les documents de référence vivent dans `docs/`, l'ancien nom reste dans le dépôt et dans l'historique Git, et aucun document antérieur n'est modifié. Cette coexistence est assumée et datée.
 
 ---
 
@@ -221,7 +221,7 @@ Le tableau ci-dessous est la carte de responsabilité du projet. Il sera repris 
 | ID | Question | Options | Qui valide |
 | :-- | :-- | :-- | :-- |
 | DEC-001 | Renommer le dépôt Git en `mioevents` ? | (a) renommer maintenant, (b) renommer après la soutenance, (c) garder le nom actuel et n'utiliser Mioevents que dans la documentation | Encadrant |
-| DEC-002 | Faire de `docs/mioevents/` la base documentaire de référence ? | (a) oui, les anciens documents restent en lecture seule, (b) non, mise à jour progressive des anciens | Encadrant |
+| DEC-002 | Faire de `docs/` la base documentaire de référence ? | **Tranchée par le binôme le 03/12** : (a) oui, `docs/` porte les treize documents de référence, les sept anciens sont regroupés dans `docs/historique/` avec leur contenu inchangé | Encadrant |
 | DEC-003 | Confirmer la source principale YouTube + import CSV de première classe ? | (a) oui, (b) ajouter X en source secondaire | Encadrant |
 | DEC-004 | Confirmer que le corpus d'entraînement reste AfriSenti + corpus football maison ? | (a) oui, (b) ajouter MSAC et DarijaReviews aux métriques principales | Encadrant |
 | DEC-005 | Ajouter l'agent Mioevents Analyst au périmètre du MVP L2 ? | (a) oui, deux outils réels minimum, (b) non, le reporter à une extension | Encadrant |
@@ -229,7 +229,7 @@ Le tableau ci-dessous est la carte de responsabilité du projet. Il sera repris 
 | DEC-007 | Valider le calendrier de dix journées J1–J10 (04/12 → 17/12) ? | (a) oui, (b) décaler le L2 | Encadrant et binôme |
 | DEC-008 | Qui porte quelle partie du binôme sur le module Big Data ? | (a) répartition par composant, (b) répartition par livrable | Encadrant |
 | DEC-052 | Le module Big Data est porté par le même binôme : comment répartir les trois lots de rôles du CDC sur deux personnes ? | (a) trois lots répartis et écrits, annoncés à l'enseignant (retenu), (b) un troisième membre ponctuel, (c) dérogation écrite | Enseignant du module |
-| DEC-053 | Verser le CDC Big Data dans le dépôt pour le citer sans ambiguïté ? | (a) oui, sous `docs/mioevents/annexes/`, (b) non, conservation par le binôme | Encadrant |
+| DEC-053 | Verser le CDC Big Data dans le dépôt pour le citer sans ambiguïté ? | (a) oui, sous `docs/annexes/`, (b) non, conservation par le binôme | Encadrant |
 | DEC-010 | Confirmer Lambda comme choix d'architecture, avec ses limites et le test de réconciliation ? | **Tranchée par le binôme** : (a) Lambda retenu, avec le test de réconciliation ; Kappa reste documenté comme repli. Accord de l'enseignant à recueillir | Enseignant du module |
 | DEC-021 | Valider la fiche de proposition d'une page avant tout développement ? | (a) oui, après comptage de volumétrie, (b) non, fiche à revoir | Enseignant du module |
 

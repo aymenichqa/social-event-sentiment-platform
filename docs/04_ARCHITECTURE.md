@@ -14,7 +14,7 @@
 
 Trois documents se contredisent, et la contradiction est réelle.
 
-- `docs/03_architecture_et_conception.md` refuse explicitement les microservices, Kafka, Kubernetes, l'entrepôt de données et le stockage vectoriel, et diffère l'orchestrateur de traitements.
+- `docs/historique/03_architecture_et_conception.md` refuse explicitement les microservices, Kafka, Kubernetes, l'entrepôt de données et le stockage vectoriel, et diffère l'orchestrateur de traitements.
 - Le cahier des charges du module Big Data, transmis le 03/12/2026, **impose** Kafka Connect, Debezium ou NiFi pour l'ingestion, Delta Lake ou Iceberg pour le stockage, Great Expectations pour la qualité, Spark SQL pour le cube, Spark MLlib pour un modèle, Airflow et MLflow pour l'orchestration et le suivi, Superset et Grafana pour la restitution, plus un catalogue, la sécurité et le RGPD.
 - Ce même CDC impose une architecture **Lambda ou Kappa**, organisée en trois couches médaillon, et trois lots de rôles ; le projet est porté par le binôme, ces trois lots sont répartis sur deux personnes et annoncés à l'enseignant.
 

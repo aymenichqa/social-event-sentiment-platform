@@ -20,7 +20,7 @@ Le document 00 dit ce qu'est Mioevents. Ce document répond à trois questions q
 
 Il ne remplace aucun document antérieur, il ne réécrit aucune exigence, et il ne supprime rien. Il cite les documents existants par section, et il ajoute ce qui manquait : la répartition nominative, la matrice de conformité et la trace des trois décisions.
 
-Les documents de `docs/` (hors `docs/mioevents/`) restent en lecture seule. Ils racontent l'historique du projet et ne sont ni modifiés, ni déplacés, ni supprimés.
+Les sept anciens documents sont regroupés dans `docs/historique/`, avec leur contenu inchangé. Ils racontent l'historique du projet et ne sont ni réécrits, ni supprimés.
 
 ---
 
@@ -105,7 +105,7 @@ Message prêt à envoyer :
 >
 > Bonjour,
 >
-> Nous suivons le module Processus Décisionnel Big Data en binôme (Ihssane Moutchou et Aymen Ichqarrane), et non en trinôme. Les trois lots de rôles du CDC sont répartis entre nous deux et écrits dans `docs/mioevents/12_VISION_DIVISION_CONFORMITE.md` §3.1 : lot A (ingestion, lakehouse, qualité) pour Ihssane, lot B (analytics et ML) pour Aymen, lot C (orchestration, restitution, gouvernance) partagé. Le périmètre des livrables reste celui du CDC.
+> Nous suivons le module Processus Décisionnel Big Data en binôme (Ihssane Moutchou et Aymen Ichqarrane), et non en trinôme. Les trois lots de rôles du CDC sont répartis entre nous deux et écrits dans `docs/12_VISION_DIVISION_CONFORMITE.md` §3.1 : lot A (ingestion, lakehouse, qualité) pour Ihssane, lot B (analytics et ML) pour Aymen, lot C (orchestration, restitution, gouvernance) partagé. Le périmètre des livrables reste celui du CDC.
 >
 > Pouvez-vous nous confirmer cette répartition, et nous indiquer si le format binôme est accepté pour le module ?
 >
@@ -279,13 +279,13 @@ Aucune ligne de ce tableau ne bloque le démarrage : chacune a une date de déci
 
 ```bash
 # Les trois décisions tranchées, et leur statut
-grep -n "DEC-031\|DEC-010\|DEC-054" docs/mioevents/*.md
+grep -n "DEC-031\|DEC-010\|DEC-054" docs/*.md
 
 # Le journal des décisions reste complet : 60 identifiants uniques
-grep -o "DEC-[0-9]\{3\}" docs/mioevents/09_RISKS_GOVERNANCE.md | sort -u | wc -l
+grep -o "DEC-[0-9]\{3\}" docs/09_RISKS_GOVERNANCE.md | sort -u | wc -l
 
 # Le nom du produit est écrit de la même façon partout
-grep -rho "Mio[a-zA-Z]*" docs/mioevents | sort | uniq -c
+grep -rho "Mio[a-zA-Z]*" docs | sort | uniq -c
 
 # Aucun fichier de code n'a bougé
 git status --short

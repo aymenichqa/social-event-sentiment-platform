@@ -396,7 +396,7 @@ Aligné sur `08_ROADMAP.md`. Le MVP L2 du PFA reste prioritaire jusqu'au 17/12.
 | DEC-010 | Confirmer Lambda comme choix, avec ses limites écrites | **Tranchée par le binôme** : Lambda retenu, test de réconciliation ; Kappa en repli | Enseignant du module |
 | DEC-021 | Valider la fiche de proposition d'une page avant tout développement | Enseignant du module |
 | DEC-052 | Annoncer le binôme à l'enseignant et confirmer la répartition des trois lots sur deux personnes | Enseignant du module |
-| DEC-053 | Verser le CDC Big Data dans le dépôt, sous `docs/mioevents/annexes/`, pour le citer sans ambiguïté | Encadrant |
+| DEC-053 | Verser le CDC Big Data dans le dépôt, sous `docs/annexes/`, pour le citer sans ambiguïté | Encadrant |
 | DEC-054 | Confirmer Debezium sur la base de service comme source en CDC | **Tranchée par le binôme** : Debezium retenu, repli « boîte d'envoi » | Enseignant du module |
 | DEC-055 | Trancher le catalogue de métadonnées | Enseignant du module |
 | DEC-056 | Trancher le stockage historique : Delta Lake ou Iceberg | Enseignant du module |

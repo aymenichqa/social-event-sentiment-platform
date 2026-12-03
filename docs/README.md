@@ -4,7 +4,14 @@
 **Encadrant :** Larhlimi Abderrahim — **Établissement :** EMSI
 **Dernière mise à jour :** 03/12/2026
 
-Cette documentation est la référence du projet. Les documents de `docs/` (hors `docs/mioevents/`) restent en lecture seule : ils racontent l'historique et ne sont ni supprimés, ni déplacés, ni réécrits.
+Cette documentation est la référence du projet : une seule série de treize documents numérotés, à la racine de `docs/`. Les sept anciens documents sont regroupés dans `docs/historique/`, avec leur contenu inchangé ; ils racontent l'historique et ne sont ni réécrits, ni supprimés.
+
+```
+docs/
+  README.md                        ce fichier : index et ordre de lecture
+  00_PROJECT_VISION.md … 12_…      les treize documents de référence
+  historique/                      sept anciens documents, contenu inchangé
+```
 
 ---
 
@@ -65,5 +72,6 @@ Cette documentation est la référence du projet. Les documents de `docs/` (hors
 - **Une division nominative en trois lots** est proposée, avec un message prêt à envoyer à l'enseignant — `12_VISION_DIVISION_CONFORMITE.md` §3.
 - **Une matrice de conformité** relie chaque consigne des deux modules et chaque brique de la stack imposée à son rôle et à son état réel — `12_VISION_DIVISION_CONFORMITE.md` §5.
 - **Un nettoyage de cohérence** a été fait sur les documents 00 à 11 : noms, statuts de décision, seuils et formulations, sans aucune suppression.
+- **Une seule documentation** : les treize documents de référence sont à la racine de `docs/`, les sept anciens dans `docs/historique/`, sans doublon de numérotation ni dossier séparé.
 
 Aucun fichier de code n'a été modifié, aucune bibliothèque n'a été installée, et les documents antérieurs sont intacts.

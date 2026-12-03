@@ -65,7 +65,7 @@ Deux semaines de travail, cinq journées chacune. Les fins de semaine ne sont pa
 | :-- | :-- | :-- |
 | Relire les documents 00 à 06 et corriger les incohérences | Binôme | Version corrigée, datée |
 | Trancher le nom et le dépôt (DEC-001) | Encadrant | Décision écrite |
-| Valider la base documentaire `docs/mioevents/` (DEC-002) | Encadrant | Décision écrite |
+| Consigner la base documentaire `docs/` (DEC-002, tranchée) | Encadrant | Décision écrite |
 | Confirmer le calendrier de dix journées (DEC-007) | Encadrant | Décision écrite |
 | Attribuer les deux rôles de portage (DEC-045) | Binôme | Attribution écrite |
 

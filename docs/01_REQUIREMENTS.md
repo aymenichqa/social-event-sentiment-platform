@@ -17,7 +17,7 @@ Chaque exigence porte un identifiant stable, une priorité, un critère de véri
 - **Priorité** : `D` = doit, `S` = devrait, `P` = pourrait, `N` = ne sera pas fait dans ce cycle.
 - **Critère de vérification** : ce que l'on observe pour dire « c'est fait ». Un critère qui ne peut pas être observé n'est pas un critère, c'est une intention.
 - **Source** : d'où vient l'exigence. Trois sources possibles :
-  - `CDC PFA` → `docs/01_cahier_des_charges.md` (exigences F1–F8, NF1–NF15) ;
+  - `CDC PFA` → `docs/historique/01_cahier_des_charges.md` (exigences F1–F8, NF1–NF15) ;
   - `CDC BD` → cahier des charges « Processus Décisionnel Big Data ». **Ce document n'est pas présent dans le dépôt.** Les exigences marquées `CDC BD` sont donc des reformulations à confronter au document réel avant d'être considérées comme contractuelles ;
   - `Mioevents` → exigence nouvelle introduite par cette réorganisation documentaire (agent, garde-fous, socle commun).
 

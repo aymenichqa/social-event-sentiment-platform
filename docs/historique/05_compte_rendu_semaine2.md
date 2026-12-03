@@ -2,7 +2,7 @@
 
 > **Note d'usage (à masquer avant remise).** Ce compte rendu est rempli pour l'état **réel** du dépôt au 27/11/2026. Trois éléments du livrable L2 ne sont pas faits (CI, `Dockerfile`, tests) : ils sont déclarés comme tels en §4 avec leur correction et leur échéance. Si la remise intervient après l'action 1 du plan, il suffit de basculer les cases correspondantes et de compléter §6.
 >
-> Compilation en PDF : ce fichier suit la structure du gabarit fourni. Pour produire `docs/compte-rendu-semaine2.pdf`, il faut la classe LaTeX et le modèle Pandoc du kit (couleur `aremplir`, environnement `consigne`, commande `\consignesfalse`) — ils ne sont pas dans le dépôt. Sans ce modèle, la conversion `pandoc docs/05_compte_rendu_semaine2.md -o docs/compte-rendu-semaine2.pdf` produit un PDF correct mais sans la mise en page imposée.
+> Compilation en PDF : ce fichier suit la structure du gabarit fourni. Pour produire `docs/compte-rendu-semaine2.pdf`, il faut la classe LaTeX et le modèle Pandoc du kit (couleur `aremplir`, environnement `consigne`, commande `\consignesfalse`) — ils ne sont pas dans le dépôt. Sans ce modèle, la conversion `pandoc docs/historique/05_compte_rendu_semaine2.md -o docs/compte-rendu-semaine2.pdf` produit un PDF correct mais sans la mise en page imposée.
 
 ## 1. Identification
 
@@ -114,9 +114,9 @@ curl -s localhost:8000/health            # {"status":"ok","version":"0.1.0"}
 
 | Prévu pour la semaine 2 | Réalisé | Écart et cause |
 | :-- | :-- | :-- |
-| Cahier des charges | `docs/01_cahier_des_charges.md` (327 lignes) | Aucun |
-| État de l'art et sources | `docs/02_etat_de_lart_et_sources.md` (315 lignes, 24 références) | Aucun ; trois licences restent **ÀV** (MSAC, DarijaReviews, MTCD) |
-| Architecture et conception | `docs/03_architecture_et_conception.md` (745 lignes, 13 diagrammes validés) | Aucun |
+| Cahier des charges | `docs/historique/01_cahier_des_charges.md` (327 lignes) | Aucun |
+| État de l'art et sources | `docs/historique/02_etat_de_lart_et_sources.md` (315 lignes, 24 références) | Aucun ; trois licences restent **ÀV** (MSAC, DarijaReviews, MTCD) |
+| Architecture et conception | `docs/historique/03_architecture_et_conception.md` (745 lignes, 13 diagrammes validés) | Aucun |
 | Premier module exécutable | Rien | Écart majeur : le temps a été mis dans la conception et la vérification des sources, pas dans le code |
 | CI et `Dockerfile` | Rien | Dépend du premier module : on ne conteneurise pas une application inexistante |
 

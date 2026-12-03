@@ -26,7 +26,7 @@ Un match de Botola produit plusieurs milliers de commentaires en deux heures, en
 
 Le critère de réussite est mesurable et unique : sur un match jamais vu à l'entraînement, Macro-F1 ≥ 0,55 (seuil minimal) avec une cible à 0,65, et un pic restitué dans le dashboard moins de 60 s après l'import du lot.
 
-**Preuve :** `docs/01_cahier_des_charges.md` §2 (problématique et personas), §3 (objectifs O1–O7), §10.2 (seuils) ; `docs/03_architecture_et_conception.md` §5 (cas d'usage).
+**Preuve :** `docs/historique/01_cahier_des_charges.md` §2 (problématique et personas), §3 (objectifs O1–O7), §10.2 (seuils) ; `docs/historique/03_architecture_et_conception.md` §5 (cas d'usage).
 
 ### 2. Quel périmètre MVP avez-vous retenu et quelles fonctions avez-vous reportées ?
 
@@ -34,7 +34,7 @@ Nous avons volontairement réduit à un seul événement à la fois, une seule s
 
 Nous avons exclu, avec une raison écrite pour chaque exclusion : le temps réel strict (< 5 s, WebSocket permanent), Instagram et TikTok en production (permissions et API Research inaccessibles à un compte étudiant), la collecte massive d'historique X (payant), les émotions fines, la prédiction de résultat de match, l'application mobile native, l'authentification multi-utilisateurs complète, et toute donnée privée ou scraping hors CGU. Le périmètre est verrouillé : toute nouveauté passe en « extension », jamais dans le MVP.
 
-**Preuve :** `docs/01_cahier_des_charges.md` §5.1 (inclus), §5.2 (exclus et justification). Le tableau a été relu et validé par les deux membres avant rédaction.
+**Preuve :** `docs/historique/01_cahier_des_charges.md` §5.1 (inclus), §5.2 (exclus et justification). Le tableau a été relu et validé par les deux membres avant rédaction.
 
 ### 3. Qu'aviez-vous prévu depuis le dernier point et qu'avez-vous réellement terminé ?
 
@@ -68,7 +68,7 @@ Le corpus d'entraînement principal est la piste **darija marocaine (`ary`) d'Af
 
 Sources secondaires : **UMSAB** via `cardiffnlp/tweet_sentiment_multilingual` pour l'évaluation multilingue (AR/FR/EN, 3 classes), **MSAC** (2 000 tweets, binaire) et **DarijaReviews** (851 avis) comme tests de robustesse, avec licences à confirmer avant usage dans les métriques principales.
 
-**Preuve :** `docs/02_etat_de_lart_et_sources.md` §3.1 (tableau des onze sources avec licence et statut V/ÀV), §4 (ADR-001).
+**Preuve :** `docs/historique/02_etat_de_lart_et_sources.md` §3.1 (tableau des onze sources avec licence et statut V/ÀV), §4 (ADR-001).
 
 ### 6. Les données couvrent-elles réellement le problème posé ? Que simulez-vous ?
 
@@ -78,7 +78,7 @@ Ce que nous simulons, et qui doit être étiqueté comme tel : le **`ReplayConne
 
 Limites assumées : les commentateurs YouTube ne sont pas le public du stade ; la population connectée est plus jeune et plus urbaine ; le neutre est sur-représenté dans les commentaires informatiques.
 
-**Preuve :** `docs/02_etat_de_lart_et_sources.md` §3.2–3.3, §5.1 (colonne `synthetic`) ; `docs/03_architecture_et_conception.md` §4.2 (`ReplayConnector`).
+**Preuve :** `docs/historique/02_etat_de_lart_et_sources.md` §3.2–3.3, §5.1 (colonne `synthetic`) ; `docs/historique/03_architecture_et_conception.md` §4.2 (`ReplayConnector`).
 
 ### 7. Comment avez-vous nettoyé, annoté et séparé les données sans fuite ?
 
@@ -88,7 +88,7 @@ Côté fuite de données, trois règles : déduplication par empreinte SHA-256 d
 
 Annotation : guide d'une page (définitions des trois classes, douze exemples frontières, règle pour l'ironie, pour la négation, pour les messages informatifs), pré-annotation par la baseline **toujours revue par un humain**, deux annotateurs indépendants sur 100 % du corpus, κ calculé par lot de 200, arbitrage par un troisième annotateur en cas de désaccord irréductible, outil Label Studio avec taxonomie versionnée dans `configs/`.
 
-**Preuve :** `docs/02_etat_de_lart_et_sources.md` §5.2 (règles de découpage), §5.3 (protocole d'annotation) ; `docs/01_cahier_des_charges.md` F3.1–F3.4.
+**Preuve :** `docs/historique/02_etat_de_lart_et_sources.md` §5.2 (règles de découpage), §5.3 (protocole d'annotation) ; `docs/historique/01_cahier_des_charges.md` F3.1–F3.4.
 
 ### 8. Quelle insuffisance des données risque de fausser votre conclusion ?
 
@@ -100,7 +100,7 @@ Ensuite le **fossé de domaine** : un modèle entraîné sur des tweets généri
 
 Enfin la **taille** : 1 200 à 1 500 commentaires, c'est peu, donc la variance est élevée. Mesure : intervalles de confiance à 95 % par bootstrap (1 000 rééchantillonnages), trois graines, et comparaison appariée au lieu d'un simple écart de moyennes.
 
-**Preuve :** `docs/01_cahier_des_charges.md` §10.1 ; `docs/02_etat_de_lart_et_sources.md` §2.7 (verrous) et §5.4 (volumétrie).
+**Preuve :** `docs/historique/01_cahier_des_charges.md` §10.1 ; `docs/historique/02_etat_de_lart_et_sources.md` §2.7 (verrous) et §5.4 (volumétrie).
 
 ### 9. Quels composants fonctionnent et comment échangent-ils les données ?
 
@@ -118,7 +118,7 @@ GET /events/{id}/timeseries?window=2m
 ]}
 ```
 
-**Preuve :** `docs/03_architecture_et_conception.md` §3 (C4 conteneurs), §4 (composants), §11 (contrats d'API, 21 endpoints).
+**Preuve :** `docs/historique/03_architecture_et_conception.md` §3 (C4 conteneurs), §4 (composants), §11 (contrats d'API, 21 endpoints).
 
 ### 10. Pourquoi avez-vous choisi ces frameworks plutôt qu'une solution plus simple ?
 
@@ -126,7 +126,7 @@ La stack est en partie imposée par le sujet (React, FastAPI, Transformers, Post
 
 Ce que nous avons écarté, et pourquoi : un dashboard Streamlit seul (rapide à écrire, mais pas d'API à démontrer, et un « outil » plutôt qu'une « plateforme ») ; une base documentaire (agrégats et intégrité) ; et un LLM génératif dans le chemin critique — coût par appel, non-déterminisme, étiquettes hallucinées, évaluation non reproductible en PFA. Ce dernier point est une décision, pas un oubli : il est tracé dans les ADR.
 
-**Preuve :** `docs/03_architecture_et_conception.md` §12 (ADR-002 à ADR-007).
+**Preuve :** `docs/historique/03_architecture_et_conception.md` §12 (ADR-002 à ADR-007).
 
 ### 11. Comment gérez-vous l'état, la mémoire, les erreurs et les reprises ?
 
@@ -136,7 +136,7 @@ L'idempotence est assurée par deux clés — `source:external_id` fourni par la
 
 Exemple d'échec traité : une collecte YouTube renvoie 403 `quotaExceeded` à la troisième page → le job passe en `failed` avec la page exacte, aucune ligne partielle n'est perdue, la relance le lendemain repart de ce `page_token`.
 
-**Preuve :** `docs/03_architecture_et_conception.md` §8.1 (diagramme d'états du job), §10.2 (tables `ingestion_job`, `raw_post`), `docs/01_cahier_des_charges.md` F2.3–F2.4.
+**Preuve :** `docs/historique/03_architecture_et_conception.md` §8.1 (diagramme d'états du job), §10.2 (tables `ingestion_job`, `raw_post`), `docs/historique/01_cahier_des_charges.md` F2.3–F2.4.
 
 **Correction prioritaire sur les données ou la conception :** le protocole de données est solide sur le papier mais n'a **aucune implémentation** : pas de script d'import, pas de vérification automatique d'absence de fuite, pas de `dataset_card` versionné. C'est l'action 2 du plan.
 
@@ -159,7 +159,7 @@ Une trace de scénario, telle qu'elle sera journalisée :
 | `ok` (2 tokens, aucun signal) | Sous le seuil → abstention, pas d'étiquette inventée | aucun | `abstained=true`, pas de sentiment |
 | 412 commentaires en 2 min, médiane 60 | Volume > médiane + 3×MAD → pic | `TrendDetector.score()` puis `TopicExtractor` | Alerte, 3 thèmes, 3 extraits |
 
-**Preuve :** `docs/03_architecture_et_conception.md` §4.2 (pipeline NLP), §7.1 (séquence de collecte et d'analyse).
+**Preuve :** `docs/historique/03_architecture_et_conception.md` §4.2 (pipeline NLP), §7.1 (séquence de collecte et d'analyse).
 
 ### 13. Quel résultat obtenez-vous avec des règles ou une chaîne sans agent ?
 
@@ -167,7 +167,7 @@ C'est justement notre point de comparaison obligatoire, et il est déjà spécif
 
 Nous n'avons **pas encore de chiffre mesuré** : l'implémentation de la baseline est prévue en semaine 5. Ce que nous pouvons dire aujourd'hui, c'est ce que dit la littérature sur le même corpus : sur la piste darija de SemEval-2023, DarijaBERT tourne autour de 0,51 de F1 et les meilleurs systèmes de la campagne atteignent environ 0,71 en F1 pondéré toutes langues confondues. Cela situe l'attente, pas notre résultat.
 
-**Preuve :** `docs/02_etat_de_lart_et_sources.md` §2.3 et référence [12] ; protocole dans `docs/01_cahier_des_charges.md` §10.1.
+**Preuve :** `docs/historique/02_etat_de_lart_et_sources.md` §2.3 et référence [12] ; protocole dans `docs/historique/01_cahier_des_charges.md` §10.1.
 
 ### 14. Si plusieurs agents collaborent, quel rôle distinct remplit chacun ?
 
@@ -175,7 +175,7 @@ Il n'y a **pas** de multi-agents, et c'est un choix argumenté plutôt qu'un man
 
 Si le périmètre s'élargissait (collecte multi-plateformes, rédaction de synthèses, veille continue), trois rôles se justifieraient : un **collecteur** (quotas, reprises), un **analyste** (sentiment, thèmes, pics) et un **rapporteur** (synthèse rédigée, avec sources vérifiables). À ce moment-là, la comparaison avec un agent unique devra être faite sur les mêmes cas et le même budget, sinon l'ajout ne se défend pas.
 
-**Preuve :** `docs/03_architecture_et_conception.md` §1 (drivers) et ADR-005 (collecte par lots, pas en streaming).
+**Preuve :** `docs/historique/03_architecture_et_conception.md` §1 (drivers) et ADR-005 (collecte par lots, pas en streaming).
 
 ### 15. Comment vérifiez-vous une sortie du LLM avant de l'utiliser ?
 
@@ -183,7 +183,7 @@ Il n'y a pas de LLM dans le chemin critique, donc cette question n'a aujourd'hui
 
 Si nous ajoutons une synthèse par LLM en extension, la validation sera en trois barrières : sortie **JSON stricte** validée par un schéma Pydantic (trois étiquettes autorisées, aucune autre) ; **ancrage obligatoire** — chaque affirmation doit citer des identifiants de commentaires réellement présents en base, sinon la phrase est rejetée ; et **abstention** si le modèle ne peut pas citer de source. Aucune synthèse ne part vers l'extérieur sans relecture humaine.
 
-**Preuve :** `docs/03_architecture_et_conception.md` ADR-004 (interface `SentimentModel` et sortie typée) ; `docs/01_cahier_des_charges.md` F4.1.
+**Preuve :** `docs/historique/03_architecture_et_conception.md` ADR-004 (interface `SentimentModel` et sortie typée) ; `docs/historique/01_cahier_des_charges.md` F4.1.
 
 ### 16. Quelles actions exigent une validation humaine et quelles limites imposez-vous ?
 
@@ -193,7 +193,7 @@ Les plafonds sont chiffrés et viennent de contraintes mesurées : quota YouTube
 
 Scénario d'action refusée, testé au prochain point : dépassement du budget → l'appel est bloqué côté application (pas seulement côté fournisseur), le job passe en `failed` avec la raison, et l'interface affiche « quota atteint, reprise demain » au lieu d'un message d'erreur brut.
 
-**Preuve :** `docs/02_etat_de_lart_et_sources.md` §3.2 (quotas mesurés) ; `docs/01_cahier_des_charges.md` NF5–NF9.
+**Preuve :** `docs/historique/02_etat_de_lart_et_sources.md` §3.2 (quotas mesurés) ; `docs/historique/01_cahier_des_charges.md` NF5–NF9.
 
 ### 17. Quels tests prouvent que les fonctions annoncées marchent réellement ?
 
@@ -211,7 +211,7 @@ Pour le produit, deux indicateurs : le **rappel de détection des pics** (cible 
 
 Le protocole de mesure est figé avant les résultats, ce qui évite de choisir la métrique qui arrange : même test, mêmes splits, trois graines, baseline comparée sur exactement le même prétraitement.
 
-**Preuve :** `docs/01_cahier_des_charges.md` §10.1–10.2 (protocole et seuils).
+**Preuve :** `docs/historique/01_cahier_des_charges.md` §10.1–10.2 (protocole et seuils).
 
 **Correction prioritaire sur l'agent ou les tests :** rien n'est testable en l'état. L'action 1 (squelette exécutable) doit précéder toute discussion sur la qualité du modèle.
 
@@ -235,7 +235,7 @@ Le protocole de mesure est figé avant les résultats, ce qui évite de choisir 
 
 Ce que la littérature permet d'attendre, à titre de repère et non de résultat : sur `ary`, les systèmes de SemEval-2023 tournent entre 0,51 (DarijaBERT) et environ 0,71 en F1 pondéré toutes langues. Notre seuil de 0,55 est donc volontairement prudent.
 
-**Preuve :** `docs/01_cahier_des_charges.md` §10.2 ; `docs/02_etat_de_lart_et_sources.md` §2.3.
+**Preuve :** `docs/historique/01_cahier_des_charges.md` §10.2 ; `docs/historique/02_etat_de_lart_et_sources.md` §2.3.
 
 ### 20. Quels sont vos trois échecs les plus importants et comment les expliquez-vous ?
 
@@ -277,7 +277,7 @@ Trois principes tenus dès maintenant, avant même d'avoir des secrets à proté
 
 Ce qui reste à faire et qui est déclaré : la clé d'administration n'est pas implémentée, et le script de purge n'existe pas. La politique de journalisation est écrite (logs JSON avec identifiant de corrélation, jamais de texte de commentaire en clair dans les logs d'erreur).
 
-**Preuve :** `.gitignore` (données, `.env`, `.cloud-attachments/`), `docs/03_architecture_et_conception.md` §14 (analyse de menaces), `docs/02_etat_de_lart_et_sources.md` §3.3 (cadre légal).
+**Preuve :** `.gitignore` (données, `.env`, `.cloud-attachments/`), `docs/historique/03_architecture_et_conception.md` §14 (analyse de menaces), `docs/historique/02_etat_de_lart_et_sources.md` §3.3 (cadre légal).
 
 ---
 
@@ -314,7 +314,7 @@ Deuxièmement, la mention « dataset validé » doit être nuancée : AfriSenti 
 
 Troisièmement, le README annonçait une architecture de dossiers sans dire qu'ils étaient vides ; il a été complété par un index de la documentation et une section par jalon.
 
-**Preuve :** `docs/00_audit_squelette_et_architecture.md` (constats P0/P1/P2), `docs/02` §3.1 (colonne statut), `README.md`.
+**Preuve :** `docs/historique/00_audit_squelette_et_architecture.md` (constats P0/P1/P2), `docs/02` §3.1 (colonne statut), `README.md`.
 
 ### 28. Quelles sont vos trois prochaines actions prioritaires ?
 
@@ -332,7 +332,7 @@ Nous gardons en revanche un plan de repli écrit, déclenché si l'action 1 n'es
 
 Le choix des données et des outils ne change pas : AfriSenti reste la seule source à la fois assez grande, licenciée proprement et comparable à la littérature ; le passage de MongoDB à PostgreSQL est déjà tranché et documenté. Ce qui reste à tenir, c'est le **volume promu dans les dix semaines**, pas la direction technique.
 
-**Preuve :** `docs/01_cahier_des_charges.md` §5 et §12 ; `docs/03` §15.3 (ce qui est volontairement différé).
+**Preuve :** `docs/historique/01_cahier_des_charges.md` §5 et §12 ; `docs/03` §15.3 (ce qui est volontairement différé).
 
 ### 30. Quelle preuve présenterez-vous lors du prochain point d'avancement ?
 

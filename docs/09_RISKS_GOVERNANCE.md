@@ -149,7 +149,7 @@ Statuts : **V** = validée, **T** = tranchée par le binôme (appliquée, réver
 | ID | Décision | Statut | Valideur |
 | :-- | :-- | :-: | :-- |
 | DEC-001 | Renommer le dépôt en `mioevents` | O | Encadrant |
-| DEC-002 | Faire de `docs/mioevents/` la base documentaire de référence | P | Encadrant |
+| DEC-002 | Base documentaire de référence unifiée sous `docs/`, anciens documents dans `docs/historique/` | T | Encadrant |
 | DEC-003 | Source principale YouTube et import CSV de première classe | P | Encadrant |
 | DEC-004 | Corpus d'entraînement principal et corpus football comme test final | P | Encadrant |
 | DEC-005 | Inclure l'agent dans le périmètre du L2 | O | Encadrant |
