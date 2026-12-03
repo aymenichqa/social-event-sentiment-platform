@@ -44,7 +44,7 @@ Conséquence pratique : pendant la transition, les documents de référence vive
 | :-- | :-- | :-- |
 | Objectif | Un MVP exécutable, mesuré, démontrable | Un cadrage décisionnel, une faisabilité et une architecture justifiée |
 | Livrable attendu | **L2 « MVP mesuré »** | Fiche de proposition validée, chaîne Lambda jusqu'à Gold, modèle Spark MLlib, rapport de 15 à 20 pages |
-| Échéance de travail | 17/12/2026 (fin de la deuxième semaine de travail) | 01/01/2027, par étapes jusqu'à la soutenance |
+| Échéance de travail | 17/12/2026 (fin de la deuxième semaine de travail) | **13/12/2026** (remise du module) ; soutenance à confirmer |
 | Preuve de réussite | Démonstration reproductible + premier score mesuré + analyse de trois échecs | Décisions justifiées, alternatives comparées, environnement vérifié |
 | Ce qui compte le plus | La vérité de la mesure | La justification des choix |
 
@@ -130,9 +130,9 @@ Le MVP est réussi si, depuis un clone du dépôt, une personne extérieure peut
 
 Le détail exécutable est dans `02_MVP_L2.md`.
 
-### 8.2 Au 01/01/2027 — la soutenance
+### 8.2 Au 13/12/2026 — la remise du module Big Data
 
-Le projet est réussi si, en plus du MVP :
+Le module est réussi si :
 
 1. la fiche de proposition d'une page a été validée avant le développement ;
 2. la chaîne tourne de l'ingestion au tableau de bord, en trois couches Bronze, Silver et Gold ;
@@ -142,6 +142,8 @@ Le projet est réussi si, en plus du MVP :
 6. le modèle de données est commun aux deux modules et documenté ;
 7. la gouvernance est démontrée : catalogue, sécurité, RGPD ;
 8. les limites — linguistiques, de licence, de volume — sont écrites noir sur blanc.
+
+Le MVP du PFA est évalué séparément le 17/12/2026 (voir §8.1).
 
 ---
 

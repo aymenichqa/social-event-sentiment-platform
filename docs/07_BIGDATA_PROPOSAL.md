@@ -344,32 +344,30 @@ Le CDC énumère cinq critères pour valider un sujet. Nous les reprenons un par
 
 | # | Livrable exigé | État au 03/12/2026 | Échéance |
 | :-: | :-- | :-- | :-- |
-| 1 | Dépôt Git avec README, `docker-compose` et jeu de données ou script de génération | README existant ; `docker-compose` et jeu de démonstration absents | Avant le 17/12 pour le jeu, avant la soutenance pour la chaîne |
-| 2 | Rapport technique de 15 à 20 pages | Documents de cadrage existants ; rapport non rédigé | S9–S10 |
-| 3 | Support de soutenance de 10 à 15 diapositives | Absent | S10 |
-| 4 | Démonstration en direct de la chaîne complète | Absente | S9, répétée en S10 |
-| 5 | Fiche de contribution individuelle | Absente | S10, avec les noms réels |
+| 1 | Dépôt Git avec README, `docker-compose` et jeu de données ou script de génération | README existant ; `docker-compose` et jeu de démonstration absents | **13/12/2026** |
+| 2 | Rapport technique de 15 à 20 pages | Documents de cadrage existants ; rapport non rédigé | **12/12/2026** |
+| 3 | Support de soutenance de 10 à 15 diapositives | Absent | **12/12/2026** |
+| 4 | Démonstration en direct de la chaîne complète | Absente | **13/12/2026**, répétée le 12/12 |
+| 5 | Fiche de contribution individuelle | Absente | **13/12/2026**, avec les noms réels |
 
 ---
 
 ## 12. Planning du module
 
-Aligné sur `08_ROADMAP.md`. Le MVP L2 du PFA reste prioritaire jusqu'au 17/12.
+Aligné sur `08_ROADMAP.md`. Le module Big Data est dû le **13/12/2026** : il est prioritaire du 04 au 13/12, puis le PFA prend le relais du 14 au 17/12. Les jours J1 à J10 ci-dessous correspondent au 04/12 → 13/12.
 
-| Jour | Module Big Data | Livrable |
-| :-: | :-- | :-- |
-| J1 | Relire ce document, trancher Lambda, préparer la fiche | Fiche de proposition prête |
-| J2 | Compter la volumétrie sur trois vidéos, remettre la fiche | Fiche soumise, estimation datée |
-| J3 | Trancher la version de Python, vérifier Docker et Java | Note d'environnement |
-| J4 | Écrire le `docker-compose` et le jeu de démonstration | Chaîne qui démarre |
-| J5 | Bronze : ingestion et capture de changements | Un lot réel en Bronze |
-| J6 | Silver : contrôles Great Expectations | Un lot conforme en Silver |
-| J7 | Gold : cube Spark SQL | Cube interrogeable |
-| J8 | MLlib : features et premier modèle | Métriques produites |
-| J9 | Airflow et MLflow : DAG et suivi | DAG complet, expériences tracées |
-| J10 | Superset et Grafana : restitution et monitoring | Trois indicateurs affichés |
-| S9 | Réconciliation batch / speed, catalogue, RGPD | Rapport de réconciliation, chapitre gouvernance |
-| S10 | Rapport, support, démonstration | Livrables 2 à 5 |
+| Jour | Date | Module Big Data | Livrable |
+| :-: | :-- | :-- | :-- |
+| J1 | 04/12 | Rédiger et envoyer la fiche ; préparer l'environnement Docker | Fiche soumise, note d'environnement |
+| J2 | 05/12 | Schéma, jeu de démonstration, preuve CDC : une ligne arrive dans Kafka | Preuve CDC datée |
+| J3 | 06/12 | Normalisation et baseline (socle partagé) ; écriture de Bronze | Premier score, un lot en Bronze |
+| J4 | 07/12 | Compter la volumétrie, compléter la fiche ; Silver et Great Expectations | Volumétrie mesurée, lot conforme en Silver |
+| J5 | 08/12 | Gold : cube Spark SQL, trois indicateurs | Cube interrogeable |
+| J6 | 09/12 | MLlib et MLflow : features, modèle, métriques | Modèle entraîné et tracé |
+| J7 | 10/12 | Airflow : un DAG de l'ingestion à Gold | DAG exécuté de bout en bout |
+| J8 | 11/12 | Superset, Grafana, catalogue et purge RGPD | Deux tableaux de bord, purge tracée |
+| J9 | 12/12 | Rapport, support, répétition, fiches de contribution | Livrables 2 à 5 prêts |
+| J10 | 13/12 | Démonstration finale et remise | Chaîne démontrée, dépôt à jour |
 
 **Une contrainte de calendrier à assumer.** Cette chaîne est ambitieuse pour la période. Si elle ne tient pas, le repli consiste à livrer la chaîne jusqu'à Gold avec un seul indicateur, et à écrire clairement que Superset, Grafana et MLflow sont partiels. Un repli déclaré vaut mieux qu'une chaîne annoncée et absente.
 

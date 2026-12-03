@@ -75,5 +75,6 @@ docs/
 - **Une seule documentation** : les treize documents de référence sont à la racine de `docs/`, les sept anciens dans `docs/historique/`, sans doublon de numérotation ni dossier séparé.
 
 - **Une base exécutable** : paquet `mioevents`, `pyproject.toml` et premier test qui passe (J1).
+- **Échéance corrigée** : le module Big Data est dû le **13/12/2026**, et non le 01/01/2027 ; l'ordre du calendrier est révisé dans `08_ROADMAP.md` §0.
 
 Aucun fichier de code existant n'a été modifié ; la base exécutable a été ajoutée le 03/12/2026. Les documents antérieurs sont intacts.

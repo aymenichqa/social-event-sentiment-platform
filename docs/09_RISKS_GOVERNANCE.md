@@ -193,7 +193,7 @@ Statuts : **V** = validée, **T** = tranchée par le binôme (appliquée, réver
 | DEC-043 | Périmètre de démonstration : un match ou plusieurs | O | Enseignant du module |
 | DEC-044 | Priorité « doit » pour les exigences de l'agent | O | Encadrant |
 | DEC-045 | Attribution nominative des deux rôles de portage | O | Encadrant |
-| DEC-046 | Priorité absolue du MVP L2 jusqu'au 17/12 | O | Encadrant |
+| DEC-046 | Priorité : Big Data jusqu'au 13/12, puis PFA du 14 au 17/12 | T | Encadrant |
 | DEC-047 | Fins de semaine comme temps d'annotation et de marge | O | Binôme |
 | DEC-048 | Date de la revue hebdomadaire avec l'encadrant | O | Encadrant |
 | DEC-049 | Corpus de démonstration de 500 messages comme jeu officiel | O | Encadrant |
@@ -205,7 +205,7 @@ Statuts : **V** = validée, **T** = tranchée par le binôme (appliquée, réver
 | DEC-055 | Trancher le catalogue de métadonnées | O | Enseignant du module |
 | DEC-056 | Trancher le format du stockage historique | O | Enseignant du module |
 | DEC-057 | Trancher la variante d'ingestion en flux | O | Enseignant du module |
-| DEC-058 | Confirmer la priorité du MVP jusqu'au 17/12, puis bascule sur la chaîne | O | Encadrant et enseignant du module |
+| DEC-058 | Priorité révisée le 03/12 : Big Data dû le 13/12, PFA du 14 au 17/12 | T | Encadrant et enseignant du module |
 | DEC-059 | Deux démonstrations distinctes : MVP pour le PFA, chaîne complète pour le Big Data | O | Encadrant et enseignant du module |
 | DEC-060 | Toute étape simulée de la chaîne Big Data est annoncée comme simulée | O | Enseignant du module |
 
@@ -222,7 +222,7 @@ Trois décisions qui bloquaient le travail ont été tranchées le 03/12/2026 pa
 | DEC-001 | Nom du dépôt | Toute la documentation et les liens en dépendent | Encadrant |
 | DEC-006 | Deux profils ou architecture unique | Conditionne l'architecture et le module Big Data | Encadrant et enseignant du module |
 | DEC-045 | Attribution des rôles | Conditionne le planning et l'historique Git | Encadrant |
-| DEC-046 | Priorité du MVP L2 | Conditionne la répartition du temps sur dix journées | Encadrant |
+| DEC-046 | Priorité Big Data puis PFA | Le Big Data est dû le 13/12, le PFA le 17/12 | Encadrant |
 | DEC-021 | Correspondance avec le cahier des charges Big Data | Conditionne la validité de tout le document 07 | Enseignant du module |
 
 **Question ouverte à porter au responsable :** qui arbitre une contradiction entre les deux enseignants des deux modules ? Si les deux cahiers des charges exigent des choses incompatibles, le binôme ne peut pas trancher à leur place, et la soutenance ne peut pas se tenir sur une ambiguïté non levée.

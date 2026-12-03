@@ -37,7 +37,7 @@ Quatre questions, quatre réponses attendues :
 
 **La frontière, en une phrase.** Mioevents ne dit pas ce que pense le public : il dit ce qui a été écrit, dans cette langue, sur cette plateforme, à cette heure. C'est cette phrase qui évite les promesses intenables, et elle est reprise dans chaque document.
 
-**Deux modules, un seul projet.** Le PFA livre un MVP mesuré et démontrable au 17/12/2026 ; le module Big Data livre une chaîne décisionnelle justifiée au 01/01/2027. Les deux partagent les concepts, le modèle de données et les contrats (`00_PROJECT_VISION.md` §3 et §4, `04_ARCHITECTURE.md` §5), et ils s'exécutent selon **deux profils** décrits dans `04_ARCHITECTURE.md`.
+**Deux modules, un seul projet.** Le PFA livre un MVP mesuré et démontrable au 17/12/2026 ; le module Big Data livre une chaîne décisionnelle justifiée au 13/12/2026. Les deux partagent les concepts, le modèle de données et les contrats (`00_PROJECT_VISION.md` §3 et §4, `04_ARCHITECTURE.md` §5), et ils s'exécutent selon **deux profils** décrits dans `04_ARCHITECTURE.md`.
 
 **Ce que le projet n'est pas** : un prédicteur de résultat de match, un outil de modération, une collecte exhaustive, un système temps réel à la seconde, ou un profileur d'individus (`00_PROJECT_VISION.md` §7).
 
@@ -199,7 +199,7 @@ La stack Big Data reste **décrite, pas installée** : elle est prévue au §5.2
 | Rapport de 15 à 20 pages, support de 10 à 15 diapositives | CDC BD §4.2 et §4.3 | `07_BIGDATA_PROPOSAL.md` §11 | **À rédiger** |
 | Démonstration en direct de la chaîne complète | CDC BD §4.4 | `07_BIGDATA_PROPOSAL.md` §11, `10_DEMO_RUNBOOK.md` | **À préparer**, chemin hors ligne documenté |
 | Fiche de contribution individuelle | CDC BD §4.5 | `12_VISION_DIVISION_CONFORMITE.md` §3.2 | **À remplir** en fin de projet |
-| Calendrier 04/12 → 17/12, soutenance 01/01/2027 | Encadrant | `08_ROADMAP.md` §2 | Respecté par le planning |
+| Calendrier 04/12 → 17/12, remise Big Data le 13/12 | Encadrant | `08_ROADMAP.md` §0 | Révisé le 03/12 : Big Data prioritaire jusqu'au 13/12 |
 | Deux modules, un seul projet, un socle commun | Les deux CDC | `00_PROJECT_VISION.md` §3, `04_ARCHITECTURE.md` §5 | Écrit |
 | Aucune métrique inventée ; « non fait » s'écrit « non fait » | Règle interne, `00_PROJECT_VISION.md` §9 | `06_EVALUATION.md` §5, `09_RISKS_GOVERNANCE.md` §5.2 | Respecté dans les documents, **aucune mesure produite** |
 

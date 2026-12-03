@@ -69,10 +69,10 @@ Ce document existe pour une raison simple : les onze autres documents sont des d
 | But | Une application qui marche, mesurée, démontrée | Une chaîne de traitement qui transforme et décide |
 | Qui l'utilise | Le binôme, en démonstration | Le binôme, en démonstration |
 | Ce qui est jugé | 20 cas, un score mesuré, une démo de 10 minutes | Une chaîne complète en trois couches, un rapport et une démo |
-| Échéance | **17/12/2026** | **01/01/2027** |
+| Échéance | **17/12/2026** | **13/12/2026** |
 | Ce qui est partagé | Le modèle conceptuel, les données, les métriques | Le modèle conceptuel, les données, les métriques |
 
-Le piège : croire que le Big Data doit être fini le 17/12. Non. Le planning réserve les semaines suivantes : la chaîne avance **en parallèle**, par petites tâches, et ne prend **jamais** les dix journées du MVP. C'est la décision DEC-058 : le MVP est prioritaire jusqu'au 17/12, puis la chaîne prend le relais.
+Le piège : croire que le Big Data est le projet « de plus tard ». Non : il est dû le **13/12/2026**, avant le PFA. Du 04 au 13/12, la chaîne passe devant ; du 14 au 17/12, le PFA termine. C'est la décision DEC-058, révisée le 03/12.
 
 ### 2.2 Le corpus darija et le corpus football ne sont pas interchangeables
 
@@ -263,7 +263,7 @@ Ces vingt cas vérifient que le produit fait ce qu'il promet. Ils sont **conçus
 | Volume du corpus football | ≥ 800 messages | Test final, tenu à l'écart |
 | Date de comptage de volumétrie | 7 décembre 2026 | Estimer devient mesurer |
 | Rendu du MVP L2 | **17 décembre 2026** | La démonstration et le rapport |
-| Soutenance / rendu Big Data | **1er janvier 2027** | La chaîne et le rapport |
+| Rendu du module Big Data | **13 décembre 2026** | La chaîne, le rapport et la démonstration |
 
 **Un chiffre sans les quatre informations** (date, dataset, version, commande) **n'est pas publiable**. C'est la règle la plus utile du document 06.
 

@@ -10,6 +10,47 @@
 
 ---
 
+## 0. Révision du 03/12/2026 — le module Big Data est dû le 13/12
+
+Le module Processus Décisionnel Big Data a une **remise le 13/12/2026**, et non le 01/01/2027. Le calendrier change donc d'ordre : le Big Data passe devant jusqu'au 13/12, le PFA prend le relais du 14 au 17/12.
+
+| Période | Priorité | Ce qui est produit |
+| :-- | :-- | :-- |
+| **04 → 13/12** | Big Data | Fiche soumise, preuve CDC, Bronze, Silver, Gold, MLlib, Airflow, Superset et Grafana, rapport, support, démonstration |
+| **14 → 17/12** | PFA | API, page, 20 cas, mesures, démonstration L2, rapport |
+
+**Deux règles qui rendent ce calendrier tenable.**
+
+1. **Un seul chemin de données, une seule chaîne.** Les mêmes données, le même modèle et les mêmes métriques servent aux deux modules : pas de deuxième projet.
+2. **On coupe le périmètre, pas les preuves.** Trois indicateurs, un DAG, un modèle MLlib, deux tableaux de bord. Ce qui n'est pas fait est écrit comme extension, jamais annoncé comme fait.
+
+**Ce qui sort du chemin critique.** L'agent du PFA (REQ-F-40 à F-47) n'est pas nécessaire à la remise du 13/12 ; il revient le 15/12 si les 20 cas sont prêts. Un transformeur reste hors périmètre. Aucune brique n'est annoncée sans avoir tourné.
+
+**La fiche de proposition reste un verrou.** Le CDC interdit tout développement avant sa validation (DEC-021). Elle est rédigée et envoyée le 04/12 avec la méthode de volumétrie et la mention « valeur mesurée le 07/12 » ; si l'enseignant exige le chiffre avant de valider, le comptage du 07/12 devient la première priorité et la chaîne démarre le 07/12 au soir.
+
+### Le détail des dix jours
+
+| Jour | Date | Big Data | PFA (en parallèle, si le temps le permet) |
+| :-: | :-- | :-- | :-- |
+| J1 | 04/12 | Fiche rédigée et envoyée ; Docker : PostgreSQL, Kafka, Debezium | Base installable (faite) ; premier commit d'Ihssane |
+| J2 | 05/12 | Schéma, jeu de démonstration, preuve CDC : une ligne insérée arrive dans Kafka | — |
+| J3 | 06/12 | Normalisation, baseline TF-IDF, tests ; écriture de Bronze | Premier score daté |
+| J4 | 07/12 | Comptage de volumétrie, fiche complétée ; Silver et Great Expectations | — |
+| J5 | 08/12 | Gold : cube Spark SQL, trois indicateurs | — |
+| J6 | 09/12 | MLlib et MLflow : features, modèle, métriques | — |
+| J7 | 10/12 | Airflow : un DAG de l'ingestion à Gold | — |
+| J8 | 11/12 | Superset, Grafana, catalogue, purge RGPD | — |
+| J9 | 12/12 | Rapport, support, répétition, fiches de contribution | — |
+| J10 | 13/12 | Démonstration finale et remise | — |
+| J11 | 14/12 | — | Baseline réutilisée ; API `/health`, `/metrics`, `/timeseries` |
+| J12 | 15/12 | — | Page, 20 cas, agent si les cas sont prêts |
+| J13 | 16/12 | — | Mesures, trois échecs, rapport L2 |
+| J14 | 17/12 | — | Démonstration et remise du PFA |
+
+**Le point de non-retour.** Si la preuve CDC (J2) n'est pas obtenue le 05/12, on réduit la chaîne à Gold avec un seul indicateur et on l'écrit : un repli déclaré vaut mieux qu'une chaîne annoncée et absente.
+
+---
+
 ## 1. Point de départ, daté
 
 | Élément | État au 03/12/2026 |
@@ -17,8 +58,8 @@
 | Fichiers suivis par Git | 22 |
 | Commits | 5 |
 | Lignes de logique métier | 0 |
-| Tests | 0 |
-| Documents de référence | 7 nouveaux documents (00 à 06) + ce document |
+| Tests | 2 tests de fumée (base du 03/12) |
+| Documents de référence | 13 documents numérotés (00 à 12) + index |
 | Python | 3.14.4 — **tranchée** le 03/12 (DEC-031) |
 | Conteneurs | Version 29.9.3 présente |
 | Java | Version 21 LTS présente |
@@ -39,6 +80,8 @@ Le calendrier officiel des dix semaines place la semaine 5 du 27/11 au 03/12, et
 ## 2. Le calendrier de dix journées
 
 Deux semaines de travail, cinq journées chacune. Les fins de semaine ne sont pas des journées d'ingénierie : elles servent à l'annotation, à la relecture et à la marge.
+
+**Révision du 03/12 :** ce tableau décrit le **contenu** du PFA. Les dates effectives sont celles du §0 : Big Data jusqu'au 13/12, PFA du 14 au 17/12.
 
 | Jour | Date | Objectif principal | Livrable de la journée | Critère de sortie |
 | :-: | :-- | :-- | :-- | :-- |
@@ -172,7 +215,7 @@ Deux semaines de travail, cinq journées chacune. Les fins de semaine ne sont pa
 
 ## 5. Le module Big Data, en parallèle
 
-Le module Big Data ne consomme pas le temps du MVP avant le 17/12. Ses phases se répartissent autrement.
+Le module Big Data est dû le **13/12/2026** : il passe devant jusqu'à cette date, et le PFA prend le relais du 14 au 17/12. Ses phases se répartissent sur ces dix jours.
 
 | Phase | Quand | Ce qui est fait | Livrable | Sortie exigée par le CDC |
 | :-- | :-- | :-- | :-- | :-- |
@@ -185,24 +228,18 @@ Le module Big Data ne consomme pas le temps du MVP avant le 17/12. Ses phases se
 | **Airflow et MLflow** | J9 | DAG complet et suivi des expériences | DAG et expériences tracées | Orchestration et MLOps (§1) |
 | **Superset et Grafana** | J9–J10 | Trois indicateurs et monitoring | Tableau de bord et monitoring | Restitution (§1) |
 | **Modèle de données commun** | J5–J7 | Vérifier la compatibilité avec le socle | `05_DATA_MODEL.md` validé | Cohérence des deux modules |
-| **Gouvernance** | S9 | Catalogue, RGPD, rétention | Chapitre du rapport | Gouvernance (§1) |
-| **Rapport et soutenance** | S9–S10 | Rapport de 15 à 20 pages, support de 10 à 15 diapositives, fiche de contribution | Livrables 2 à 5 | Livrables finaux (§4) |
+| **Gouvernance** | 11/12 | Catalogue, RGPD, rétention | Chapitre du rapport | Gouvernance (§1) |
+| **Rapport et remise** | 12–13/12 | Rapport de 15 à 20 pages, support de 10 à 15 diapositives, fiche de contribution | Livrables 2 à 5 | Livrables finaux (§4) |
 
 **Ce qui a changé dans ce planning.** Avant le CDC, la priorité du module était « mesurer la volumétrie et trancher les technologies ». Après le CDC, la première priorité est **la fiche de proposition validée**, parce qu'aucun développement n'est autorisé avant elle : c'est un verrou, pas une formalité.
 
-**Règle de priorité.** Si une journée est serrée, c'est le MVP qui gagne. Le module Big Data a jusqu'au 01/01/2027 ; le MVP a jusqu'au 17/12/2026.
+**Règle de priorité.** Du 04 au 13/12, c'est le Big Data qui gagne ; du 14 au 17/12, c'est le PFA. Une journée ne se partage pas entre les deux : elle a un seul objectif.
 
 ---
 
-## 6. Après le L2 : les trois dernières semaines
+## 6. Après le 17/12 : soutenance et consolidation
 
-| Semaine | Dates | Objectif | Livrable | Critère |
-| :-- | :-- | :-- | :-- | :-- |
-| **S8** | 18/12 → 24/12 | Tests et sécurité | Rapport de tests, corrections | Défauts principaux corrigés |
-| **S9** | 25/12 → 31/12 | Expérimentation et analyse | Résultats et figures | Comparaison à la baseline, analyse d'erreurs |
-| **S10** | 01/01/2027 | Rapport et soutenance | Rapport, dépôt, diaporama | Démonstration et reproductibilité |
-
-Sur ces trois semaines, le module Big Data termine sa preuve d'ingestion, ses tableaux de bord décisionnels et son chapitre de rapport.
+Les deux remises passées, les semaines suivantes servent aux corrections, à la soutenance et à la démonstration finale. Le calendrier officiel de soutenance n'est pas confirmé à la date de ce document : il sera ajouté ici dès qu'il sera connu. Aucune nouvelle fonctionnalité n'entre dans le périmètre après le 17/12 ; seules les corrections et la consolidation sont autorisées.
 
 ---
 
@@ -228,7 +265,7 @@ flowchart LR
 | API avant page | Sans endpoint, la page n'a rien à afficher |
 | Tests avant démonstration | Une démonstration non testée n'est pas reproductible |
 
-**Le chemin critique fait neuf journées sur dix.** La seule marge structurelle est J2 : l'audit des données peut déborder d'une demi-journée sans décaler la suite, à condition que le comptage de volumétrie soit fait.
+**Le chemin critique PFA reste celui-ci, mais il est comprimé sur le 14–17/12.** La marge de l'audit des données a disparu : tout retard sur la collecte ou la baseline se paie directement sur la démonstration.
 
 ---
 
