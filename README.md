@@ -4,6 +4,10 @@ Plateforme d'analyse des sentiments et de détection de tendances sur les résea
 
 **Binôme :** Ihssane Moutchou et Aymen Ichqarrane — projet académique (PFA).
 
+**Nom du produit :** **Mioevents** — le dépôt Git garde son nom actuel (DEC-001), la documentation utilise Mioevents.
+
+**Documentation de référence :** `docs/mioevents/` — treize documents datés de 00 à 12, avec un index dans `docs/mioevents/README.md`. Le document `12_VISION_DIVISION_CONFORMITE.md` contient la vision, la division du travail entre les deux personnes et la matrice de conformité aux consignes des deux modules. Les documents de `docs/` restent en lecture seule, pour l'historique.
+
 ## Présentation
 
 Ce projet vise à concevoir et développer une plateforme de **Social Listening** spécialisée dans les événements de football.
