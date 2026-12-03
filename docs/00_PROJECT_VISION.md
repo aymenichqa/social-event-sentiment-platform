@@ -221,7 +221,7 @@ Le tableau ci-dessous est la carte de responsabilité du projet. Il sera repris 
 | ID | Question | Options | Qui valide |
 | :-- | :-- | :-- | :-- |
 | DEC-001 | Renommer le dépôt Git en `mioevents` ? | (a) renommer maintenant, (b) renommer après la soutenance, (c) garder le nom actuel et n'utiliser Mioevents que dans la documentation | Encadrant |
-| DEC-002 | Faire de `docs/` la base documentaire de référence ? | **Tranchée par le binôme le 03/12** : (a) oui, `docs/` porte les treize documents de référence, les sept anciens sont regroupés dans `docs/historique/` avec leur contenu inchangé | Encadrant |
+| DEC-002 | Faire de `docs/` la base documentaire de référence ? | **Tranchée par le binôme le 03/12** : (a) oui, `docs/` porte les treize documents de référence, les sept anciens sont regroupés dans `docs/historique/` avec leur texte conservé et leurs liens internes mis à jour | Encadrant |
 | DEC-003 | Confirmer la source principale YouTube + import CSV de première classe ? | (a) oui, (b) ajouter X en source secondaire | Encadrant |
 | DEC-004 | Confirmer que le corpus d'entraînement reste AfriSenti + corpus football maison ? | (a) oui, (b) ajouter MSAC et DarijaReviews aux métriques principales | Encadrant |
 | DEC-005 | Ajouter l'agent Mioevents Analyst au périmètre du MVP L2 ? | (a) oui, deux outils réels minimum, (b) non, le reporter à une extension | Encadrant |

@@ -47,7 +47,7 @@ data/
   processed/   # Données prêtes pour l'entraînement
 
 docs/             # Documentation de référence (00 à 12 + index)
-docs/historique/   # Anciens documents, conservés tels quels
+docs/historique/   # Anciens documents, texte conservé
 frontend/      # Interface web et dashboard
 scripts/       # Scripts utilitaires
 notebooks/     # Analyses exploratoires et prototypes
