@@ -10,7 +10,7 @@ Plateforme d'analyse des sentiments et de détection de tendances sur les résea
 
 **Documentation de référence :** `docs/` — une seule série de treize documents numérotés de 00 à 12, index et ordre de lecture dans `docs/README.md`. Le document `12_VISION_DIVISION_CONFORMITE.md` contient la vision, la division du travail entre les deux personnes et la matrice de conformité aux consignes des deux modules.
 
-**Anciens documents :** `docs/historique/` — sept documents conservés tels quels, en lecture seule, pour l'historique.
+**Anciens documents :** `docs/historique/` — sept documents au texte conservé, liens internes mis à jour, en lecture seule, pour l'historique.
 
 ## Présentation
 

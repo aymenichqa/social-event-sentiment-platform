@@ -20,7 +20,7 @@ Le document 00 dit ce qu'est Mioevents. Ce document répond à trois questions q
 
 Il ne remplace aucun document antérieur, il ne réécrit aucune exigence, et il ne supprime rien. Il cite les documents existants par section, et il ajoute ce qui manquait : la répartition nominative, la matrice de conformité et la trace des trois décisions.
 
-Les sept anciens documents sont regroupés dans `docs/historique/`, avec leur contenu inchangé. Ils racontent l'historique du projet et ne sont ni réécrits, ni supprimés.
+Les sept anciens documents sont regroupés dans `docs/historique/` avec leur texte conservé ; seuls leurs liens internes vers les anciens documents ont été mis à jour. Ils racontent l'historique du projet et ne sont ni réécrits, ni supprimés.
 
 ---
 

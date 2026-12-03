@@ -4,13 +4,13 @@
 **Encadrant :** Larhlimi Abderrahim — **Établissement :** EMSI
 **Dernière mise à jour :** 03/12/2026
 
-Cette documentation est la référence du projet : une seule série de treize documents numérotés, à la racine de `docs/`. Les sept anciens documents sont regroupés dans `docs/historique/`, avec leur contenu inchangé ; ils racontent l'historique et ne sont ni réécrits, ni supprimés.
+Cette documentation est la référence du projet : une seule série de treize documents numérotés, à la racine de `docs/`. Les sept anciens documents sont regroupés dans `docs/historique/` avec leur texte conservé et leurs liens internes mis à jour ; ils racontent l'historique et ne sont ni réécrits, ni supprimés.
 
 ```
 docs/
   README.md                        ce fichier : index et ordre de lecture
   00_PROJECT_VISION.md … 12_…      les treize documents de référence
-  historique/                      sept anciens documents, contenu inchangé
+  historique/                      sept anciens documents, texte conservé
 ```
 
 ---

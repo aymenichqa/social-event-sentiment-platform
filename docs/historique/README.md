@@ -1,6 +1,6 @@
 # Documents historiques
 
-Ces sept documents ont été écrits avant la documentation de référence Mioevents. **Leur contenu est conservé tel quel** : ils ont seulement changé de dossier le 03/12/2026, pour que `docs/` ne contienne qu'une seule série numérotée. Aucune ligne n'a été réécrite.
+Ces sept documents ont été écrits avant la documentation de référence Mioevents. **Leur texte est conservé** : ils ont seulement changé de dossier le 03/12/2026, pour que `docs/` ne contienne qu'une seule série numérotée. Seuls les liens internes vers les anciens documents ont été mis à jour ; aucune phrase n'a été réécrite.
 
 | Document | Rôle | Statut |
 | :-- | :-- | :-- |
