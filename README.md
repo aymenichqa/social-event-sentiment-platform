@@ -33,7 +33,7 @@ Les commentaires proviennent de multiples langues et écritures : **arabe, Darij
 ## Architecture du projet
 
 ```
-src/social_sentiment/
+src/mioevents/
   ingestion/       # Collecte et stockage des données
   preprocessing/   # Nettoyage et normalisation du texte
   nlp/             # Modèles NLP : sentiment, mots-clés, détection de langue
@@ -59,12 +59,13 @@ reports/       # Rapports d'évaluation et résultats
 ```bash
 python -m venv .venv
 .venv/Scripts/activate
-pip install -r requirements.txt
+pip install -e ".[dev]"
+pytest
 ```
 
 ## Modes de travail
 
-- **Squelette du projet** : cette version contient la structure de base et les points d'entrée.
+- **Base exécutable** : le paquet `mioevents` s'installe et un premier test passe (J1).
 - **Étape suivante** : implémentation progressive des modules (ingestion, preprocessing, nlp, evaluation, streaming, alerts).
 - **Dashboard** : interface web interactive construite avec les résultats du pipeline.
 
@@ -79,9 +80,10 @@ pip install -r requirements.txt
 - `docs/historique/04_fiche_de_cadrage_remplie.md` : fiche de suivi de l'encadrant remplie (30 questions, jalon 1).
 - `docs/historique/05_compte_rendu_semaine2.md` : compte rendu d'avancement de la semaine 2 (livrable L2).
 - `docs/historique/CDC_v0.1.md` : première version du cahier des charges, conservée pour historique.
-- `requirements.txt` : dépendances Python.
+- `requirements.txt` : dépendances Python (liste historique).
+- `pyproject.toml` : paquet installable, dépendances épinglées et configuration des tests.
 - `.gitignore` : fichiers à ignorer (données brutes, fichiers de cache, variables d'environnement).
-- `src/social_sentiment/` : code source Python du pipeline.
+- `src/mioevents/` : paquet Python du projet (base installable).
 - `data/`, `reports/`, `notebooks/`, `scripts/`, `frontend/` : fichiers générés ou à créer.
 
 ## Documentation par jalon (historique)

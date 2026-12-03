@@ -42,7 +42,7 @@ Autrement dit : la version 1.0 proposait une architecture plausible. La version 
 | §1 DAG Airflow et suivi MLflow | Orchestration de toute la chaîne, expériences tracées | À construire |
 | §1 Dashboard Superset et monitoring Grafana | Restitution métier et surveillance temps réel | À construire |
 | §1 Catalogue de métadonnées, sécurité, RGPD | Gouvernance documentée, minimisation, rétention | À construire |
-| §2 Trinômes avec rôles explicites | Trois lots de rôles, portés par le binôme | **Assumé** : trois lots répartis sur deux personnes, annoncés (§9) |
+| §2 Trinômes avec rôles explicites | Trois lots de rôles, portés par le binôme | **Confirmé le 03/12/2026** : trois lots répartis sur deux personnes, format binôme accepté (§9) |
 | §2 Fiche de proposition d'une page validée avant développement | Fiche à soumettre, puis attendre la validation | **Bloquant** |
 | §2 Au moins une source en flux ou en CDC | Capture de changements ou flux événementiel réel | À construire (§5) |
 | §2 Volume qui justifie un traitement distribué | Volumétrie estimée puis mesurée, seuil écrit | À démontrer (§7) |
@@ -133,7 +133,7 @@ Quatre arguments, dans l'ordre de force :
 
 ### 2.6 Répartition des rôles et stack
 
-Le CDC prévoit un trinôme et trois lots de rôles. Le projet est porté par le binôme : les trois lots sont donc répartis sur deux personnes, comme précisé au §9. Le découpage ci-dessous reste celui des rôles, et non celui des personnes.
+Le CDC prévoit un trinôme et trois lots de rôles. Le projet est porté par le binôme, **format confirmé par l'enseignant le 03/12/2026** : les trois lots sont répartis sur deux personnes, comme précisé au §9. Le découpage ci-dessous reste celui des rôles, et non celui des personnes.
 
 | Lot | Rôles du CDC | Ce que cela couvre dans Mioevents |
 | :-- | :-- | :-- |
@@ -308,7 +308,7 @@ Le CDC §2 exige au moins une source en flux ou en CDC. C'est une exigence que M
 
 ## 9. L'équipe : un binôme, trois lots de rôles
 
-**Le fait.** Les deux modules sont portés par le même binôme : Ihssane Moutchou et Aymen Ichqarrane. Le CDC Big Data décrit un trinôme et trois lots de rôles. Nous assumons le binôme : ce n'est pas un conflit à résoudre, c'est un choix à annoncer.
+**Le fait.** Les deux modules sont portés par le même binôme : Ihssane Moutchou et Aymen Ichqarrane. Le CDC Big Data décrit un trinôme et trois lots de rôles. Nous assumons le binôme : ce n'est pas un conflit à résoudre, c'est un choix annoncé — et **confirmé par l'enseignant le 03/12/2026**.
 
 | Lot | Rôles du CDC | Ce que cela couvre dans Mioevents | Portage |
 | :-- | :-- | :-- | :-- |
@@ -316,7 +316,7 @@ Le CDC §2 exige au moins une source en flux ou en CDC. C'est une exigence que M
 | **B** | Analytics et ML | Cube Spark SQL, features, modèle Spark MLlib, évaluation | L'autre porteur |
 | **C** | Orchestration, visualisation et gouvernance | DAG Airflow, MLflow, Superset, Grafana, catalogue, sécurité et RGPD | **Partagé** : la charge est répartie par composant, et écrite |
 
-**Ce que nous disons à l'enseignant, sans détour.** « Nous sommes deux, et nous portons les trois lots. Le lot C est partagé : Airflow et MLflow d'un côté, Superset, Grafana et gouvernance de l'autre. La répartition nominative est écrite dans la fiche de proposition et dans la fiche de contribution individuelle. » Cette phrase vaut mieux qu'un trinôme de façade où le troisième nom ne produit rien.
+**Ce que nous disons à l'enseignant, sans détour.** « Nous sommes deux, et nous portons les trois lots. Le lot C est partagé : Airflow et MLflow d'un côté, Superset, Grafana et gouvernance de l'autre. La répartition nominative est écrite dans la fiche de proposition et dans la fiche de contribution individuelle. » Cette phrase vaut mieux qu'un trinôme de façade où le troisième nom ne produit rien. **Réponse obtenue le 03/12/2026 : accord sur le format binôme et sur la répartition.**
 
 **Ce que ce choix coûte.** Le lot C est le plus lourd en nombre d'outils, et il tombe en fin de parcours, quand le temps est le plus rare. Deux réponses : le lot C est préparé tôt — Airflow et MLflow dès que Bronze existe —, et son périmètre peut être réduit à un DAG et deux tableaux de bord, sans que la chaîne cesse d'être démontrable.
 

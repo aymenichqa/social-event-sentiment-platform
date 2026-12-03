@@ -332,7 +332,7 @@ Dire « non » à temps vaut mieux que promettre et échouer. Les éléments sui
 1. Le document 07 donnait un seuil darija de 0,60 pour la baseline : corrigé en 0,50 pour la baseline et 0,60 pour le modèle retenu, conformément aux documents 02 et 06.
 2. Le document 09 annonçait un signal d'alerte « inférieur à 0,50 » sans préciser l'objet : corrigé en « sous le seuil de l'objet évalué ».
 3. Le document 01 sautait de `REQ-F-33` à `REQ-F-40` sans explication : la lacune `REQ-F-34 à F-39` est maintenant documentée comme série réservée, non attribuée.
-4. Le document 01 marquait la décision d'équipe comme « Décidée » alors que le journal la donnait « ouverte » : le statut est unifié en « proposée » (P), avec l'annonce à faire à l'enseignant.
+4. Le document 01 marquait la décision d'équipe comme « Décidée » alors que le journal la donnait « ouverte » : le statut est unifié, puis **validé par l'enseignant le 03/12/2026** (DEC-052).
 5. Le document 08 exigeait que huit décisions soient tranchées dès J1 : le critère est devenu « statut écrit : tranchée, reportée ou en attente motivée ».
 6. **Trois décisions bloquantes ont été tranchées le 03/12/2026** par le binôme, avec justification et repli : la version de Python (DEC-031, 3.14.4 conservé), Lambda (DEC-010, retenu avec le test de réconciliation), et la capture de changements (DEC-054, Debezium avec repli « boîte d'envoi »). Elles sont détaillées dans `12_VISION_DIVISION_CONFORMITE.md` §4 ; seule la confirmation de l'enseignant reste à recueillir.
 

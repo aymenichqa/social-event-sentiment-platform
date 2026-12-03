@@ -69,9 +69,11 @@ docs/
 ## Ce qui a changé le 03/12/2026
 
 - **Trois décisions bloquantes ont été tranchées** par le binôme : version de Python (DEC-031), Lambda (DEC-010) et capture de changements (DEC-054) — détail et justification dans `12_VISION_DIVISION_CONFORMITE.md` §4.
-- **Une division nominative en trois lots** est proposée, avec un message prêt à envoyer à l'enseignant — `12_VISION_DIVISION_CONFORMITE.md` §3.
+- **Le format binôme et la division nominative en trois lots ont été confirmés par l'enseignant le 03/12/2026** (DEC-052) — `12_VISION_DIVISION_CONFORMITE.md` §3.
 - **Une matrice de conformité** relie chaque consigne des deux modules et chaque brique de la stack imposée à son rôle et à son état réel — `12_VISION_DIVISION_CONFORMITE.md` §5.
 - **Un nettoyage de cohérence** a été fait sur les documents 00 à 11 : noms, statuts de décision, seuils et formulations, sans aucune suppression.
 - **Une seule documentation** : les treize documents de référence sont à la racine de `docs/`, les sept anciens dans `docs/historique/`, sans doublon de numérotation ni dossier séparé.
 
-Aucun fichier de code n'a été modifié, aucune bibliothèque n'a été installée, et les documents antérieurs sont intacts.
+- **Une base exécutable** : paquet `mioevents`, `pyproject.toml` et premier test qui passe (J1).
+
+Aucun fichier de code existant n'a été modifié ; la base exécutable a été ajoutée le 03/12/2026. Les documents antérieurs sont intacts.

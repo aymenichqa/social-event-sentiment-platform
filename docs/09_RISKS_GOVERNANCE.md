@@ -199,7 +199,7 @@ Statuts : **V** = validée, **T** = tranchée par le binôme (appliquée, réver
 | DEC-049 | Corpus de démonstration de 500 messages comme jeu officiel | O | Encadrant |
 | DEC-050 | Durée de démonstration de dix minutes, avec marge de cinq | O | Encadrant |
 | DEC-051 | Présenter la démonstration hors ligne comme telle, sans la masquer | O | Encadrant |
-| DEC-052 | Binôme assumé : annonce à l'enseignant et répartition des trois lots sur deux personnes | P | Enseignant du module |
+| DEC-052 | Binôme confirmé par l'enseignant le 03/12/2026 ; trois lots répartis sur deux personnes | V | Enseignant du module |
 | DEC-053 | Verser le CDC Big Data dans le dépôt pour le citer sans ambiguïté | O | Encadrant |
 | DEC-054 | Capture de changements comme source en CDC : Debezium retenu, repli « boîte d'envoi » | T | Enseignant du module |
 | DEC-055 | Trancher le catalogue de métadonnées | O | Enseignant du module |
@@ -209,7 +209,7 @@ Statuts : **V** = validée, **T** = tranchée par le binôme (appliquée, réver
 | DEC-059 | Deux démonstrations distinctes : MVP pour le PFA, chaîne complète pour le Big Data | O | Encadrant et enseignant du module |
 | DEC-060 | Toute étape simulée de la chaîne Big Data est annoncée comme simulée | O | Enseignant du module |
 
-**Aucune décision n'est marquée « validée » (V) à la date de ce document.** Trois décisions sont marquées « tranchée par le binôme » (T) le 03/12/2026 : elles sont appliquées, réversibles et documentées (DEC-031, DEC-010, DEC-054). C'est volontaire : le journal doit refléter la réalité, et une décision validée sans discussion serait une fiction administrative.
+**Seule DEC-052 est marquée « validée » (V) à la date de ce document**, confirmée par l'enseignant le 03/12/2026. Trois décisions sont marquées « tranchée par le binôme » (T) le 03/12/2026 : elles sont appliquées, réversibles et documentées (DEC-031, DEC-010, DEC-054), en attente de confirmation technique. C'est volontaire : le journal doit refléter la réalité, et une décision validée sans discussion serait une fiction administrative.
 
 ---
 

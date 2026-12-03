@@ -326,7 +326,7 @@ Une ligne de ce tableau ne devient une décision qu'avec sa condition remplie. S
 | DEC-055 | Trancher le catalogue de métadonnées (outil dédié ou registre versionné) | Enseignant du module |
 | DEC-056 | Trancher le format du stockage historique (Delta ou Iceberg) | Enseignant du module |
 | DEC-057 | Trancher la variante d'ingestion (Kafka Connect, Debezium seul ou NiFi) | Enseignant du module |
-| DEC-052 | Binôme assumé pour les deux modules : annonce à l'enseignant et répartition écrite des trois lots | Enseignant du module |
+| DEC-052 | Binôme et répartition écrite des trois lots sur deux personnes | **Validée par l'enseignant le 03/12/2026** | Enseignant du module |
 | DEC-031 | Trancher la version de Python (3.11, 3.12 ou 3.14) avant l'installation des dépendances | **Tranchée par le binôme** : 3.14.4 conservé, supporté par PySpark 4.3.0 | Encadrant et binôme |
 | DEC-053 | Verser le CDC Big Data dans le dépôt pour le citer sans ambiguïté | Encadrant |
 

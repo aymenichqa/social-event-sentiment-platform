@@ -204,7 +204,7 @@ C'est la section la plus importante du document : elle rend explicite ce que les
 | Qualité des données | Contrôles dans les tests | Great Expectations **imposé** | Contrôles unitaires pour le MVP ; portail bloquant pour le Big Data | Arbitrage proposé (DEC-006) |
 | Gouvernance | Absente du MVP | Catalogue **imposé**, sécurité et RGPD **imposés** | Catalogue, rétention et documentation RGPD pour le Big Data seulement | À construire (DEC-055) |
 | Source événementielle | Aucune : API interrogée | Au moins une source en flux ou en CDC **imposée** | Capture de changements sur la base de service, retenue (DEC-054) | Tranchée par le binôme, à confirmer |
-| Équipe | Binôme PFA | Trinôme **exigé** par le CDC | **Binôme assumé** : les trois lots de rôles répartis sur deux personnes, annoncés à l'enseignant | Retenu par le binôme (DEC-052), annonce à faire |
+| Équipe | Binôme PFA | Trinôme **exigé** par le CDC | **Binôme confirmé par l'enseignant le 03/12/2026** : les trois lots de rôles répartis sur deux personnes | Validé (DEC-052) |
 | Livrables | Code, tests, démonstration | `docker-compose`, rapport 15–20 p., support 10–15 diapositives, fiche de contribution | À produire côté Big Data | À planifier |
 | Périmètre temporel | Un événement à la fois | Historique sur plusieurs matchs, plusieurs saisons | MVP mono-événement ; Big Data multi-événements | Arbitrage proposé (DEC-006) |
 | Rétention | 90 jours pour les commentaires bruts | Brut purgé à 90 jours, agrégats conservés | Même règle dans les deux profils | À valider (DEC-028) |
@@ -256,7 +256,7 @@ C'est la section la plus importante du document : elle rend explicite ce que les
 | DEC-004 | Confirmer le corpus d'entraînement et les seuils repris du CDC PFA | Encadrant |
 | DEC-006 | Valider la séparation en deux profils d'exécution (MVP / Big Data) | Encadrant et enseignant du module |
 | DEC-021 | Valider la fiche de proposition d'une page avant tout développement | Enseignant du module Big Data |
-| DEC-052 | Binôme assumé : annonce à l'enseignant et répartition des trois lots sur deux personnes | Enseignant du module |
+| DEC-052 | Binôme et répartition des trois lots sur deux personnes | **Validée par l'enseignant le 03/12/2026** : format binôme accepté, trois lots répartis | Enseignant du module |
 | DEC-054 | Accepter la capture de changements comme source en CDC | **Tranchée par le binôme** : Debezium sur la base de service, repli « boîte d'envoi » ; accord de l'enseignant à recueillir | Enseignant du module Big Data |
 | DEC-055 | Trancher le catalogue de métadonnées | Enseignant du module Big Data |
 | DEC-056 | Trancher le format du stockage historique | Enseignant du module Big Data |

@@ -2,11 +2,11 @@
 
 **Projet :** Mioevents
 **Document :** 12_VISION_DIVISION_CONFORMITE
-**Version :** 1.0 — trois décisions tranchées par le binôme
+**Version :** 1.1 — format binôme confirmé le 03/12/2026
 **Date :** 03/12/2026
 **Rédaction :** Ihssane Moutchou, Aymen Ichqarrane
 **Encadrant :** Larhlimi Abderrahim — **Établissement :** EMSI
-**Statut :** décisions appliquées et réversibles (voir §4 et §10), confirmation de l'enseignant à recueillir
+**Statut :** format binôme validé ; trois décisions techniques appliquées et réversibles, confirmation à recueillir (voir §4 et §9)
 
 ---
 
@@ -49,7 +49,7 @@ Quatre questions, quatre réponses attendues :
 
 ### 3.1 Le principe : deux personnes, trois lots, un parcours produit
 
-Le CDC Big Data prévoit un trinôme et **trois lots de rôles**. Le projet est porté par un **binôme** : les trois lots sont conservés et répartis sur deux personnes, annoncés à l'enseignant (DEC-052). Aucun lot ne disparaît, et aucun lot n'est repoussé « après la soutenance ».
+Le CDC Big Data prévoit un trinôme et **trois lots de rôles**. Le projet est porté par un **binôme** : les trois lots sont conservés et répartis sur deux personnes, **format confirmé par l'enseignant le 03/12/2026** (DEC-052). Aucun lot ne disparaît, et aucun lot n'est repoussé « après la soutenance ».
 
 | Lot du CDC | Rôles du CDC | Contenu dans Mioevents | Porteur proposé | Reprise en cas d'absence |
 | :-- | :-- | :-- | :-- | :-- |
@@ -95,11 +95,13 @@ Les éléments suivants appartiennent aux deux personnes, et aucun ne se traite 
 
 **Une règle qui protège la démonstration.** `main` reste démontrable à tout moment : aucune fusion ne casse les 20 cas, et une fonctionnalité non finie reste derrière une option désactivée, pas dans le chemin principal.
 
-### 3.5 Le trinôme, assumé et annoncé
+### 3.5 Le trinôme, assumé et confirmé
 
-Le CDC Big Data exige un trinôme. Le binôme assume l'écart, l'écrit et l'annonce : les trois lots de rôles sont répartis sur deux personnes (§3.1), le périmètre des livrables reste celui du CDC, et l'enseignant est informé avant la première remise. Ce n'est pas un contournement : c'est une contrainte de formation déclarée, avec sa répartition écrite.
+Le CDC Big Data exige un trinôme. Le binôme assume l'écart, l'écrit et l'annonce : les trois lots de rôles sont répartis sur deux personnes (§3.1), le périmètre des livrables reste celui du CDC, et l'enseignant a été informé avant la première remise. Ce n'est pas un contournement : c'est une contrainte de formation déclarée, avec sa répartition écrite.
 
-Message prêt à envoyer :
+**Réponse de l'enseignant le 03/12/2026 : accord sur le format binôme et sur la répartition des trois lots.** Le message ci-dessous est conservé pour mémoire.
+
+Message envoyé (pour mémoire) :
 
 > **Objet :** Mioevents — binôme pour les deux modules, répartition des trois lots
 >
@@ -190,7 +192,7 @@ La stack Big Data reste **décrite, pas installée** : elle est prévue au §5.2
 | Trois couches médaillon Bronze, Silver, Gold | CDC BD §1 et §3 | `05_DATA_MODEL.md` §7, `07_BIGDATA_PROPOSAL.md` §4 | Écrit, **non construit** |
 | Au moins une source en flux ou en CDC | CDC BD §2 | `04_ARCHITECTURE.md` §6, `07_BIGDATA_PROPOSAL.md` §5 | **Tranchée : Debezium**, non installé |
 | Volume qui justifie un traitement distribué | CDC BD §2 | `07_BIGDATA_PROPOSAL.md` §7 | Méthode écrite, **comptage le 07/12** |
-| Trinôme et trois lots de rôles | CDC BD §2 | `12_VISION_DIVISION_CONFORMITE.md` §3, `07_BIGDATA_PROPOSAL.md` §9 | **Binôme assumé** (DEC-052), annonce à envoyer |
+| Trinôme et trois lots de rôles | CDC BD §2 | `12_VISION_DIVISION_CONFORMITE.md` §3, `07_BIGDATA_PROPOSAL.md` §9 | **Binôme validé** le 03/12/2026 (DEC-052) |
 | Fiche de proposition d'une page validée avant développement | CDC BD §2 | `07_BIGDATA_PROPOSAL.md` §2 | Rédigée, **non soumise** |
 | Sujet distinct des autres groupes | CDC BD §2 | `09_RISKS_GOVERNANCE.md` R-31 | **À déclarer** |
 | README, `docker-compose`, jeu de données ou script | CDC BD §4.1 | `07_BIGDATA_PROPOSAL.md` §11 | **À construire** |
@@ -230,7 +232,7 @@ Ce que « conforme » ne veut pas dire : que la brique tourne. Au 03/12, aucune 
 
 | Écart | Pourquoi il est assumé | Où il est écrit |
 | :-- | :-- | :-- |
-| Binôme au lieu du trinôme | Contrainte de formation déclarée, trois lots répartis sur deux personnes | §3, DEC-052 |
+| Binôme au lieu du trinôme | Contrainte de formation déclarée et **acceptée par l'enseignant le 03/12/2026**, trois lots répartis sur deux personnes | §3, DEC-052 |
 | Volumétrie non encore mesurée | Le comptage est prévu le 07/12 ; aucun chiffre n'est écrit avant | `07_BIGDATA_PROPOSAL.md` §7 |
 | Licence du corpus football à confirmer | Le corpus est le nôtre, la licence des corpus secondaires n'est pas confirmée | `03_DATA_STRATEGY.md` §2 |
 | Pas de GPU | Un transformeur reste hors périmètre ; la baseline est le résultat | `00_PROJECT_VISION.md` §7, `11_GUIDE_DEBUTANT.md` §10 |
@@ -302,7 +304,7 @@ Résultat attendu : les trois décisions portent le statut **T** et renvoient au
 | DEC-031 | Python 3.14.4 conservé, supporté par PySpark 4.3.0 | L'encadrant confirme la version |
 | DEC-010 | Lambda retenue, avec une bibliothèque de transformation unique et un test de réconciliation | L'enseignant confirme le choix |
 | DEC-054 | Debezium sur la base de service, repli « boîte d'envoi » | L'enseignant confirme la source en CDC |
-| DEC-052 | Trois lots répartis sur deux personnes, message prêt à envoyer | L'enseignant confirme le format binôme |
+| DEC-052 | Trois lots répartis sur deux personnes | **Confirmé par l'enseignant le 03/12/2026** |
 | DEC-045 | Répartition nominative proposée au §3.2 | Ihssane confirme, puis annonce |
 | DEC-021 | Fiche de proposition rédigée | Soumission après le comptage du 07/12 |
 | DEC-014 | Méthode de volumétrie écrite, sans chiffre | Comptage réel le 07/12 |

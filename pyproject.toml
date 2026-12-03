@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mioevents"
+version = "0.1.0"
+description = "Mioevents — mesure et explication de la perception du public pendant un match de football"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ihssane Moutchou" },
+    { name = "Aymen Ichqarrane" },
+]
+dependencies = [
+    "numpy==2.5.4",
+    "pandas==3.1.1",
+    "scikit-learn==1.9.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
